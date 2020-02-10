@@ -12,9 +12,15 @@ which is done by autonomous agent. This analysis gives a clear
 view about Jobike distribution in specific area. As a result,
 the bicycle availability is increased. The result of simulation is
 verified by using spatio-temporal data of Jobike. Using spatio-
-temporal analysis of Jobike movement finishes with![output](https://github.com/maksudur-rahman/ABM-research-paper/blob/master/highview.png) the result of
+temporal analysis of Jobike movement finishes with the result of
 bicycle distribution in various places at the end of the day.
+
 ![agent](https://github.com/maksudur-rahman/ABM-research-paper/blob/master/agent.png)
+![stations](https://github.com/maksudur-rahman/ABM-research-paper/blob/master/stations.PNG)
+![output](https://github.com/maksudur-rahman/ABM-research-paper/blob/master/highview.png) 
+
+
+
 ### Conclusion
 This research accomplished in a bottom up approach in dynamic system for a hypothetical
 result of jobike distribution. Spatio-temporal analysis of jobike movement is efficient for
